@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "_id": "66236b8e8f8f8f8f8f8f8f8f",
+      "name": "Demo Admin",
+      "email": "admin@sbhms.com",
+      "password": "$2a$10$wN8zXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXvXv", 
+      "role": "Admin",
+      "createdAt": "2024-04-20T10:00:00Z"
+    }
+  ],
+  "bridges": [
+    {
+      "_id": "golden-bridge",
+      "name": "Golden Gate Bridge",
+      "location": "San Francisco, CA",
+      "latitude": 37.8199,
+      "longitude": -122.4783,
+      "type": "Suspension",
+      "healthScore": 92,
+      "status": "Safe",
+      "lastInspection": "2024-03-15T00:00:00Z"
+    },
+    {
+      "_id": "brooklyn-bridge",
+      "name": "Brooklyn Bridge",
+      "location": "New York, NY",
+      "latitude": 40.7061,
+      "longitude": -73.9969,
+      "type": "Suspension",
+      "healthScore": 78,
+      "status": "Warning",
+      "lastInspection": "2024-04-01T00:00:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "_id": "alert-1",
+      "bridgeId": "brooklyn-bridge",
+      "severity": "Warning",
+      "message": "High vibration detected on main pylon",
+      "status": "Active",
+      "timestamp": "2024-04-20T09:30:00Z"
+    }
+  ],
+  "sensorData": {
+    "golden-bridge": [
+      { "timestamp": "2024-04-20T11:00:00Z", "stress": 45.2, "vibration": 1.2, "tilt": 0.05, "temp": 18.5, "humidity": 65 },
+      { "timestamp": "2024-04-20T11:05:00Z", "stress": 46.1, "vibration": 1.3, "tilt": 0.06, "temp": 18.6, "humidity": 64 }
+    ],
+    "brooklyn-bridge": [
+      { "timestamp": "2024-04-20T11:00:00Z", "stress": 68.5, "vibration": 3.4, "tilt": 0.15, "temp": 22.1, "humidity": 58 },
+      { "timestamp": "2024-04-20T11:05:00Z", "stress": 70.2, "vibration": 3.8, "tilt": 0.18, "temp": 22.3, "humidity": 57 }
+    ]
+  }
+}
